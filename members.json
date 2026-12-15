@@ -1,0 +1,10 @@
+{
+  "members": [
+    { "name": "Nitro", "role": "Management" },
+    { "name": "Lightning", "role": "Management" },
+    { "name": "Zigbagy", "role": "Core member" },
+    { "name": "Crazyboy", "role": "Core member" },
+    { "name": "Diva", "role": "Core member" },
+    { "name": "Pavi", "role": "Core member" }
+  ]
+}
